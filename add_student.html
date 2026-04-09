@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Student</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Hostel Admin</h2>
+
+<ul>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="add_student.html">Add Student</a></li>
+<li><a href="view_students.html">View Students</a></li>
+<li><a href="login.html">Logout</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Add Student</h1>
+
+<div class="form-box">
+
+<form action ="add_student.php" method='POST">
+
+<label>Student ID</label>
+<input type="number" name="student_id">
+
+<label>Name</label>
+<input type="text" name="name">
+
+<label>Gender</label>
+<input type="text" name="gender">
+
+<label>Course</label>
+<input type="text" name="course">
+
+<label>Phone</label>
+<input type="text" name="phone">
+
+<label>Email</label>
+<input type="email" name="email">
+
+<button type="submit">Add Student</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
